@@ -8,19 +8,18 @@ import logo from '../assets/logo-4almi.png';
     <div>
       <h2 class="section-title" id="zukunft-title">4Almi denkt größer.</h2>
       <p class="section-lead">
-        Hinter 4Almi steckt mehr als ein einzelner Laden. Almi plant, in Zukunft weitere Läden zu
-        eröffnen. Die Idee bleibt dieselbe: Vielfalt, Kundennähe und ein Ort, an dem Menschen
-        zusammenkommen.
+        Hinter 4Almi steckt mehr als ein einzelner Laden. Den nächsten Schritt gibt es schon:
+        4Almi Möglingen. Und Almi plant weitere Läden. Die Idee bleibt überall dieselbe: Vielfalt,
+        Kundennähe und ein Ort, an dem Menschen zusammenkommen.
       </p>
       <p class="section-lead">
-        Den Namen 4Almi wird trotzdem nur einer tragen: der Laden in Ludwigsburg. Er war der erste,
-        und er bleibt das Original.
+        Angefangen hat alles in Ludwigsburg. Dieser Laden war der erste, und er bleibt das Original.
       </p>
     </div>
 
     <div class="original reveal">
       <Image class="original-logo" src={logo} alt="" width={520} />
-      <p>Das Original.<br />Nur in Ludwigsburg.</p>
+      <p>Das Original in Ludwigsburg.<br /><span>Jetzt auch in Möglingen.</span></p>
     </div>
   </div>
 </section>
@@ -58,6 +57,10 @@ import logo from '../assets/logo-4almi.png';
     font-weight: 850;
     font-size: clamp(1.6rem, 3vw, 2.25rem);
     line-height: 1.1;
+  }
+
+  .original p span {
+    color: var(--blue-light);
   }
 
   @media (min-width: 900px) {
